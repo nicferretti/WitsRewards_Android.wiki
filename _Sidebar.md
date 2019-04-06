@@ -4,4 +4,4 @@
 
 **Navigation**
 
-*[Project members](https://github.com/nicferretti/WitsRewards_Android/wiki#project-members)
+* [Project members](https://github.com/nicferretti/WitsRewards_Android/wiki#project-members)
