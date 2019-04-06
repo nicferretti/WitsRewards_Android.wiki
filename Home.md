@@ -30,7 +30,9 @@ The WitsRewards system is to be implemented using a distributed Android mobile a
 The WitsRewards application will heavily utilize the Firebase support package developed by Google for data analytics, database storage and crash support specifically catered for mobile applications.
 
 ## High level documentation:
-Architecture
-
+Architectural Style
 
 (https://github.com/nicferretti/WitsRewards_Android/files/3050829/Architecture.pdf)
+
+Class relations
+
