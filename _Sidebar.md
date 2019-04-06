@@ -4,8 +4,8 @@
 
 **Navigation**
 
-[Project members](https://github.com/nicferretti/WitsRewards_Android/wiki#project-members)
-[Project brief](https://github.com/nicferretti/WitsRewards_Android/wiki#project-brief)
-[Continuous integration](https://github.com/nicferretti/WitsRewards_Android/wiki#continuous-integration)
-[Project Implementation](https://github.com/nicferretti/WitsRewards_Android/wiki#project-implementation)
-[High-level documentation](https://github.com/nicferretti/WitsRewards_Android/wiki#high-level-documentation)
+* [Project members](https://github.com/nicferretti/WitsRewards_Android/wiki#project-members)
+* [Project brief](https://github.com/nicferretti/WitsRewards_Android/wiki#project-brief)
+* [Continuous integration](https://github.com/nicferretti/WitsRewards_Android/wiki#continuous-integration)
+* [Project Implementation](https://github.com/nicferretti/WitsRewards_Android/wiki#project-implementation)
+* [High-level documentation](https://github.com/nicferretti/WitsRewards_Android/wiki#high-level-documentation)
