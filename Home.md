@@ -36,3 +36,4 @@ Architectural Style
 
 Class relations
 
+(https://github.com/nicferretti/WitsRewards_Android/files/3050857/Class-Relations.pdf)
