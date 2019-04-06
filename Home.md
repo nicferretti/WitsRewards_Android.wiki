@@ -22,12 +22,13 @@ The WitsRewards team believes in everyone achieving the best they can.
 ## Continuous Integration:
 Throughout the development of the WitsRewards system, GitHub will be/is the main code repository for the project. Through the implementation of TravisCI and Coveralls, every push and change is built, run, analysed and tested to ensure only clean, functional code with sufficient coverage lies within the repository.
 
-## Project implementation:
+## Project Implementation:
 ### Structure of application:
 The WitsRewards system is to be implemented using a distributed Android mobile application created with the Android Studio suite.
 
-### Database/Interface
+### Server/Datebase
 The WitsRewards application will heavily utilize the Firebase support package developed by Google for data analytics, database storage and crash support specifically catered for mobile applications.
 
 ## High level documentation:
+Architecture
 (https://github.com/nicferretti/WitsRewards_Android/files/3050829/Architecture.pdf)
