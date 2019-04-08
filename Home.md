@@ -36,6 +36,8 @@ Architectural Style
 
 Component diagram
 
+(https://user-images.githubusercontent.com/26852297/55688780-0f0ff980-597d-11e9-90c9-d9f2ec41ef2a.png)
+
 Deployment diagram
 
 
