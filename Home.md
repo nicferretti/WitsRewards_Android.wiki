@@ -34,10 +34,16 @@ Architectural Style
 
 (https://github.com/nicferretti/WitsRewards_Android/files/3050829/Architecture.pdf)
 
-Component diagram
+Class-relation diagram
 
 ![WitsRewards](https://user-images.githubusercontent.com/26852297/55688780-0f0ff980-597d-11e9-90c9-d9f2ec41ef2a.png)
 
+Component diagram
+
+![Component](https://user-images.githubusercontent.com/26852297/55688781-10412680-597d-11e9-8b6b-207daa8c294b.png)
+
 Deployment diagram
+
+![Deployment](https://user-images.githubusercontent.com/26852297/55688786-11725380-597d-11e9-8975-2e374d0b78da.png)
 
 
