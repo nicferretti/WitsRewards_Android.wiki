@@ -42,11 +42,13 @@ Component diagram
 
 ![Component](https://user-images.githubusercontent.com/26852297/55688781-10412680-597d-11e9-8b6b-207daa8c294b.png)
 
-Deployment diagram
+##4+1 Architectural view model
+
+Physical view: Deployment diagram
 
 ![Deployment](https://user-images.githubusercontent.com/26852297/55688786-11725380-597d-11e9-8975-2e374d0b78da.png)
 
-Use case diagram
+Scenario: Use case diagram
 ![WitsRewards Use Case Diagram](https://user-images.githubusercontent.com/47977629/57763890-a138b980-7702-11e9-83d9-a393c39f2819.png)
 
 
