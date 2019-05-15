@@ -32,8 +32,6 @@ The WitsRewards application will heavily utilize the Firebase support package de
 ## High level documentation:
 Architectural Style
 
-(https://github.com/nicferretti/WitsRewards_Android/files/3050829/Architecture.pdf)
-
 ![Architecture (1) (2)](https://user-images.githubusercontent.com/47977629/55716783-23dda300-59f8-11e9-8b3a-7f5c01bb0e00.png)
 
 Class-relation diagram
