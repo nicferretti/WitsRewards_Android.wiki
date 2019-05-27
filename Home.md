@@ -50,7 +50,8 @@ The WitsRewards application will heavily utilize the Firebase support package de
 
 ### Physical view: Deployment diagram
 
-![Deployment](https://user-images.githubusercontent.com/26852297/55688786-11725380-597d-11e9-8975-2e374d0b78da.png)
+![Deployment Diagram](https://user-images.githubusercontent.com/47977629/58424899-cb8e5d80-8098-11e9-9f33-fffdddb53bb5.png)
+
 
 ### Scenario: Use case diagram
 ![WitsRewards Use Case Diagram](https://user-images.githubusercontent.com/47977629/57767284-4060af80-7709-11e9-9b43-b322176a514e.png)
