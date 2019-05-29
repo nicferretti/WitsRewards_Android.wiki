@@ -42,7 +42,7 @@ The WitsRewards application will heavily utilize the Firebase support package de
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47977629/58425269-b239e100-8099-11e9-893f-382d5fc0632a.png)
 
-
+The
 
 ### Development view: Component diagram
 
