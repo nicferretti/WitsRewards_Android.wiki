@@ -82,3 +82,8 @@ The Google Firebase server contains several elements. The Firebase console compo
 
 ![WitsRewards Use Case Diagram](https://user-images.githubusercontent.com/47977629/58572462-0250a900-823c-11e9-91c0-9ba5a6caea66.png)
 
+The scenario view of this project includes two agents. The WitsRewards system and the WitsRewards user. 
+
+The user is provided with an array of functionality, beginning with registration and login services. The user is further able to view their profile and user statistics if they choose. When it comes to earning WitsRewards points, several features are provided which include checking into locations, entering/scanning codes and answering daily quizzes. All of which increment the users points. The is also an utility that allows the user to observe upcoming events in which they may earn WitsRewards points.
+
+
