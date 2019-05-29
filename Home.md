@@ -40,7 +40,8 @@ The WitsRewards application will heavily utilize the Firebase support package de
 
 ### Process view: Activity diagram
 
-![Activity Diagram](https://user-images.githubusercontent.com/47977629/58425269-b239e100-8099-11e9-893f-382d5fc0632a.png)
+![Activity Diagram](https://user-images.githubusercontent.com/47977629/58571652-7d18c480-823a-11e9-8f54-9725bfed1ede.png)
+
 
 The above activity diagram is a graphical representation of process flow, from activity to activity, of the functionality of the WitsRewards android mobile application. 
 
