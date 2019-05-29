@@ -64,7 +64,7 @@ The Firebase console component is independent in nature and handles all services
 
 ### Physical view: Deployment diagram
 
-![Deployment Diagram](https://user-images.githubusercontent.com/47977629/58424899-cb8e5d80-8098-11e9-9f33-fffdddb53bb5.png)
+![Deployment Diagram](https://user-images.githubusercontent.com/47977629/58571170-835a7100-8239-11e9-9ee4-ffb8560e286f.png)
 
 The deployment diagram observed is comprised of two major devices, the mobile Android device and the Google Firebase server which communicate over a HTTP/SSL connection.
 
