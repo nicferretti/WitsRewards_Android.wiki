@@ -42,7 +42,13 @@ The WitsRewards application will heavily utilize the Firebase support package de
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47977629/58425269-b239e100-8099-11e9-893f-382d5fc0632a.png)
 
-The
+The above activity diagram is a graphical representation of process flow from activity to activity of the functionality of the WitsRewards android mobile application. 
+
+Upon opening the application, the user is intuitively presented with the option of either registering or logging into WitsRewards. If registration is selected the user is prompted to fill in their personal information. If the registration is successful the user is provided with information about how WitsRewards works and is taken to the home screen. Similarly if the user chooses login and logs in successfully, they are taken to the home screen.  
+
+Once present at the home screen, the user will have their details/profile statistics and upcoming events visible. There are several options present for the user to select.
+
+If the user decides to view the about section of WitsRewards or chooses to view user statistics, then the respective activities will begin with the respective information displayed. If the user chooses to proceed with ‘Code services’, ‘Location services’ or ‘Event services’, then the user will be required to perform the prompted actions and if successful, the user’s WitsRewards points will be incremented.
 
 ### Development view: Component diagram
 
