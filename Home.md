@@ -66,6 +66,12 @@ The Firebase console component is independent in nature and handles all services
 
 ![Deployment Diagram](https://user-images.githubusercontent.com/47977629/58424899-cb8e5d80-8098-11e9-9f33-fffdddb53bb5.png)
 
+The deployment diagram observed is comprised of two major devices, the mobile Android device and the Google Firebase server which communicate over a HTTP/SSL connection.
+
+The mobile Android device is host to and responsible for the WitsRewards mobile APK. Within the WitsRewards application there are several components that provide the core functionality of the application and are responsible for communication with Google Firebase. 
+
+The Google Firebase server contains several elements. The Firebase console component is essential for managing the services/analytics that Google Firebase provies but it is also crucial for managing data requests from the WItsRewards mobile application. The console communicates with the Cloud Firestore database which has a container for storing all relevant information created by the WitsRewards application as collections. 
+
 
 ### Scenario: Use case diagram
 
