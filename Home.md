@@ -54,6 +54,12 @@ If the user decides to view the about section of WitsRewards or chooses to view 
 
 ![Component diagram](https://user-images.githubusercontent.com/47977629/58425246-a2ba9800-8099-11e9-9926-aeabe3db3f96.png)
 
+The WitsRewards Android mobile application is simplistic in its make-up. 
+
+The mobile application contains most of the business logic and computational responsibilities. The application component of the system contains several realizations that contain the core functionality of the application. The application component communicates with the Firebase console component through the Google Firebase API which the console provides.
+
+The Firebase console component is independent in nature and handles all services/analytics provided by Google Firebase. The console component further handles data requests by communicating through a NoSQL interface with the Cloud Firestore database component which is responsible for storing all WitsRewards logic data and user data. 
+
 
 
 ### Physical view: Deployment diagram
