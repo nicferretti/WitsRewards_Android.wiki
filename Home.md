@@ -32,7 +32,7 @@ The WitsRewards application will heavily utilize the Firebase support package de
 ## High level documentation:
 ### Architectural Style: 3-tier
 
-![Architecture (1) (2)](https://user-images.githubusercontent.com/47977629/55716783-23dda300-59f8-11e9-8b3a-7f5c01bb0e00.png)
+![Architecture](https://user-images.githubusercontent.com/47977629/58589505-5078a300-8262-11e9-87cf-792d0cec8509.png)
 
 ## 4+1 Architectural view model
 
