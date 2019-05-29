@@ -34,6 +34,11 @@ The WitsRewards application will heavily utilize the Firebase support package de
 
 ![Architecture](https://user-images.githubusercontent.com/47977629/58589505-5078a300-8262-11e9-87cf-792d0cec8509.png)
 
+The 3-tier architectural style is well suited for the WitsRewards system. Due to the nature of the application, the necessities required include some form of middle-management services (to handle user registration, business service, database communication, etc) and a real-time database for storing application and user data. A 3-tier style therefore is suitable. 
+
+Furthermore, the 3-tier style overall tends itself to faster performance, a less complex development environment and easier scalability.
+
+
 ## 4+1 Architectural view model
 
 ### Logical view: State diagram
