@@ -43,6 +43,9 @@ Furthermore, the 3-tier style overall tends itself to faster performance, a less
 
 ### Logical view: State diagram
 
+![Class diagram](https://user-images.githubusercontent.com/47977629/58663828-96e70400-832d-11e9-99b2-b2e0c9759f71.png)
+
+
 ### Process view: Activity diagram
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47977629/58571652-7d18c480-823a-11e9-8f54-9725bfed1ede.png)
