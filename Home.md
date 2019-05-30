@@ -43,7 +43,8 @@ Furthermore, the 3-tier style overall tends itself to faster performance, a less
 
 ### Logical view: Class diagram
 
-![Class diagram](https://user-images.githubusercontent.com/47977629/58663828-96e70400-832d-11e9-99b2-b2e0c9759f71.png)
+![Class diagram](https://user-images.githubusercontent.com/47977629/58666485-b7b25800-8333-11e9-8994-98ba4582c1c5.png)
+
 
 The logical view of the system is concerned with the overall functionality that is provided to the user from a class perspective.
 
