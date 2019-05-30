@@ -41,14 +41,21 @@ Furthermore, the 3-tier style overall tends itself to faster performance, a less
 
 ## 4+1 Architectural view model
 
-### Logical view: State diagram
+### Logical view: Class diagram
 
 ![Class diagram](https://user-images.githubusercontent.com/47977629/58663828-96e70400-832d-11e9-99b2-b2e0c9759f71.png)
 
+The logical view of the system is concerned with the overall functionality that is provided to the user from a class perspective.
+
+As observed in the diagram above, the student class is at the core of functionality. The rank and statistic classes exist solely due to the existence of the student class. However, the event, quiz, location and code elements are independent of the student class and exist one their own. The rank, event, quiz, location and code classes all have some form of relation to the statistics class due to the fact that when a user completes a task that earns them points, their points will be updated in the statistics class. The event class utilises the location services to ensure a user is present at the event. 
+
+A student may have many events associated with them but may only have one rank, one set of statistics and one weekly quiz association. 
 
 ### Process view: Activity diagram
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47977629/58571652-7d18c480-823a-11e9-8f54-9725bfed1ede.png)
+
+
 
 
 The above activity diagram is a graphical representation of process flow, from activity to activity, of the functionality of the WitsRewards android mobile application. 
